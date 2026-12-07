@@ -60,17 +60,13 @@
 - [x] Day 39 - Restaurant Oops
 - [x] Day 40 - ATM System
 
-
-**Day 41-45: 5 Chote Projects**
+### 🤏 Mini Project DSA ( Day 41-50)
+**Day 41-50: Mini Project DSA**
 - [ ] Day 41 - Project 2 - To-Do List
 - [ ] Day 42 - Project 3 - Number Guessing
 - [ ] Day 43 - Project 4 - Password Generator
 - [ ] Day 44 - Project 5 - Contact Book
 - [ ] Day 45 - Project 6 - Quiz App
-
-### 🚀 Phase 3: Job Wale Skills (Day 46-70)
-
-**Day 46-55: DSA Basics**
 - [ ] Day 46 - Searching (Linear Search)
 - [ ] Day 47 - Sorting (Bubble Sort)
 - [ ] Day 48 - Stack
