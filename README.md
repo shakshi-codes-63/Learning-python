@@ -37,19 +37,29 @@
 ### 🚀 Files Error Handling (Day 21-30)
 
 **Day 21-30: File & Error**
-- [ ] Day 21 - File Handling (Read)
-- [ ] Day 22 - File Handling (Write)
-- [ ] Day 23 - Error Handling (try-except)
-- [ ] Day 24 - Error Handling Practice
-- [ ] Day 25 - Modules & Import
-- [ ] Day 26 to 30 - Practice
+- [x] Day 21 - File Handling (Read)
+- [x] Day 22 - File Handling (Write)
+- [x] Day 23 - Error Handling (try-except)
+- [x] Day 24 - Error Handling Practice
+- [x] Day 25 - Modules & Import
+- [x] Day 26 - Practice file error
+- [x] Day 27 - Practice report manager
+- [x] Day 28 - Practice password safe
+- [x] Day 29 - practice expense tracker
+- [x] Day 30 - Final project diary
 
 **Day 31-40: OOPs**
-- [ ] Day 31 - Class and Object
-- [ ] Day 32 - Constructor
-- [ ] Day 33 - Inheritance
-- [ ] Day 34 - Polymorphism
-- [ ] Day 35 to 40 - OOPs Practice
+- [x] Day 31 - Class and Object
+- [x] Day 32 - Constructor
+- [x] Day 33 - Inheritance
+- [x] Day 34 - Polymorphism
+- [x] Day 35 - Bank Account Oops
+- [x] Day 36 - Library Oops
+- [x] Day 37 - Student management
+- [x] Day 38 - Shopping Cart
+- [x] Day 39 - Restaurant Oops
+- [x] Day 40 - ATM System
+
 
 **Day 41-45: 5 Chote Projects**
 - [ ] Day 41 - Project 2 - To-Do List
